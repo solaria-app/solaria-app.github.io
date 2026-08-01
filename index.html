@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solaria — Aide et support</title>
+<meta name="description" content="Aide, questions fréquentes et contact pour Solaria, l'application qui montre les terrasses parisiennes au soleil ou à l'ombre.">
+<style>
+  :root{
+    --fond:#FBF7EF; --carte:#FFFDF8; --texte:#28211B; --secondaire:#6E655B;
+    --ambre:#E7952B; --ambre-fonce:#9C5E0E; --ambre-clair:#FBEDD6;
+    --peche:#DE8A5E; --peche-clair:#F8E6D9;
+    --ombre:#69788D; --ombre-clair:#E7EAEF; --liseré:#E6DFD3;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --fond:#191512; --carte:#221D18; --texte:#F2EBE0; --secondaire:#A79C8E;
+      --ambre:#E7952B; --ambre-fonce:#F0B45F; --ambre-clair:#3A2A14;
+      --peche:#DE8A5E; --peche-clair:#3A241A;
+      --ombre:#8B9AAF; --ombre-clair:#1E252E; --liseré:#332B23;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--fond); color:var(--texte);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    padding:0 20px 80px;
+  }
+  .wrap{max-width:720px;margin:0 auto}
+  header{padding:56px 0 6px;display:flex;align-items:center;gap:16px}
+  .logo{width:52px;height:52px;border-radius:50%;flex:none;
+    background:radial-gradient(circle at 50% 50%, #FFF4E0 0 30%, var(--ambre) 32% 100%);
+    box-shadow:0 0 0 6px rgba(231,149,43,.15)}
+  h1{font-size:2rem;margin:0;letter-spacing:-.025em}
+  .tagline{color:var(--secondaire);font-size:.95rem;margin:3px 0 0}
+  .pitch{font-size:1.06rem;margin:30px 0 6px}
+  .pastilles{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 40px}
+  .p{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border-radius:999px;
+     font-size:.87rem;font-weight:600;border:1px solid transparent}
+  .p .d{width:10px;height:10px;border-radius:50%}
+  .p.s{background:var(--ambre-clair);color:var(--ambre-fonce)}   .p.s .d{background:var(--ambre)}
+  .p.pa{background:var(--peche-clair);color:var(--peche)}        .p.pa .d{background:var(--peche)}
+  .p.o{background:var(--ombre-clair);color:var(--ombre)}         .p.o .d{background:var(--ombre)}
+  h2{font-size:1.2rem;margin:44px 0 14px;letter-spacing:-.01em}
+  .q{background:var(--carte);border:1px solid var(--liseré);border-radius:14px;
+     padding:16px 18px;margin:12px 0}
+  .q h3{margin:0 0 6px;font-size:1rem;color:var(--ambre-fonce)}
+  .q p{margin:0;color:var(--texte)}
+  .q p + p{margin-top:8px}
+  .contact{background:var(--carte);border:1px solid var(--liseré);border-left:3px solid var(--ambre);
+     border-radius:14px;padding:20px 22px;margin:26px 0}
+  .contact p{margin:0 0 8px}
+  .contact p:last-child{margin:0}
+  a{color:var(--ambre-fonce)}
+  code{background:var(--carte);border:1px solid var(--liseré);border-radius:5px;padding:1px 5px;font-size:.88em}
+  ul{padding-left:22px} li{margin:5px 0}
+  hr{border:0;border-top:1px solid var(--liseré);margin:52px 0}
+  footer{color:var(--secondaire);font-size:.85rem}
+  footer a{margin-right:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="logo" aria-hidden="true"></div>
+  <div>
+    <h1>Solaria</h1>
+    <p class="tagline">Où le soleil vous attend</p>
+  </div>
+</header>
+
+<p class="pitch">Solaria montre les terrasses de café et de restaurant de Paris <strong>colorées selon qu'elles sont au soleil ou à l'ombre</strong>, à l'heure que vous choisissez. Le calcul tient compte de l'ombre portée des bâtiments <em>et</em> des arbres, et il tourne entièrement sur votre appareil.</p>
+
+<div class="pastilles">
+  <span class="p s"><span class="d"></span>Plein soleil</span>
+  <span class="p pa"><span class="d"></span>Partiel</span>
+  <span class="p o"><span class="d"></span>À l'ombre</span>
+</div>
+
+<h2>Questions fréquentes</h2>
+
+<div class="q">
+  <h3>Je ne vois aucune terrasse sur la carte</h3>
+  <p>Solaria couvre <strong>Paris et une frange immédiate</strong>, pas encore les autres villes ni la grande banlieue. Si vous êtes ailleurs, la carte sera vide : c'est normal, ce n'est pas une panne.</p>
+  <p>Si vous êtes bien à Paris, vérifiez qu'un filtre de couleur n'est pas actif — touchez à nouveau la pastille sélectionnée sous le curseur pour tout réafficher.</p>
+</div>
+
+<div class="q">
+  <h3>À quoi sert le curseur d'heure ?</h3>
+  <p>C'est le cœur de l'application. Faites-le glisser : la carte se recolore en direct et vous voyez le soleil tourner sur la ville. Vous pouvez ainsi savoir si une terrasse sera encore au soleil à 18 h, avant de vous déplacer.</p>
+</div>
+
+<div class="q">
+  <h3>D'où viennent les couleurs ?</h3>
+  <p>De la position réelle du soleil à l'instant choisi, croisée avec un profil d'ombre calculé sur 360° autour de chaque terrasse : hauteur des bâtiments alentour et hauteur des arbres publics. Les données proviennent des jeux ouverts de la Ville de Paris.</p>
+  <p>Le modèle a été validé sur le terrain avec une exactitude d'environ 92 %.</p>
+</div>
+
+<div class="q">
+  <h3>La couleur ne correspond pas à ce que je vois sur place</h3>
+  <p>Trois limites connues, assumées. La <strong>végétation privée</strong> (arbres de cour, jardins) n'existe dans aucune base publique et reste invisible du calcul. La <strong>météo</strong> n'est pas prise en compte : Solaria calcule l'ensoleillement par beau temps. Enfin, pour les lieux situés en <strong>bordure de la zone couverte</strong>, les obstacles alentour sont moins bien connus.</p>
+  <p>Si un lieu vous semble systématiquement mal classé, signalez-le : c'est utile.</p>
+</div>
+
+<div class="q">
+  <h3>Comment ajouter un favori ?</h3>
+  <p>Trois façons : balayez une terrasse vers la gauche dans la liste, touchez le cœur sur sa fiche, ou appuyez longuement sur sa pastille sur la carte.</p>
+</div>
+
+<div class="q">
+  <h3>Le bouton « Appeler » ne trouve pas de numéro</h3>
+  <p>Les numéros ne sont pas embarqués dans l'application : ils sont demandés à Google au moment où vous touchez le bouton. Deux causes possibles : l'établissement n'a pas renseigné de numéro, ou votre appareil n'a pas de connexion. Le message affiché distingue les deux cas.</p>
+</div>
+
+<div class="q">
+  <h3>Solaria fonctionne-t-elle sans connexion ?</h3>
+  <p>En grande partie, oui. Les terrasses et le calcul du soleil sont embarqués. Seuls le fond de carte, la recherche d'adresses, le temps de marche et la récupération d'un numéro nécessitent Internet.</p>
+</div>
+
+<div class="q">
+  <h3>Sur quels appareils ?</h3>
+  <p>iPhone et iPad, à partir d'<strong>iOS 17</strong>. La boussole et l'appel téléphonique nécessitent un iPhone.</p>
+</div>
+
+<div class="q">
+  <h3>Mes données sont-elles collectées ?</h3>
+  <p>Non. Aucun compte, aucune inscription, aucune publicité, aucun outil de mesure d'audience, et aucun serveur nous appartenant. Le détail complet figure dans la <a href="confidentialite.html">politique de confidentialité</a>.</p>
+</div>
+
+<h2>Nous écrire</h2>
+
+<div class="contact">
+  <p>Une question, un bug, une terrasse mal classée, une ville que vous aimeriez voir couverte ?</p>
+  <p><strong><a href="mailto:REMPLACER@EXEMPLE.COM">REMPLACER@EXEMPLE.COM</a></strong></p>
+  <p style="color:var(--secondaire);font-size:.9rem">Réponse sous quelques jours. Pour signaler une erreur de couleur, précisez le nom de l'établissement, la date et l'heure : c'est ce qui permet de corriger le modèle.</p>
+</div>
+
+<hr>
+
+<footer>
+  <p>
+    <a href="confidentialite.html">Politique de confidentialité</a>
+    <a href="mailto:REMPLACER@EXEMPLE.COM">Contact</a>
+  </p>
+  <p>Données cartographiques : Apple Plans. Données ouvertes : Ville de Paris. Catalogue des établissements : Google Places.</p>
+</footer>
+
+</div>
+</body>
+</html>
